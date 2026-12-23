@@ -8,6 +8,8 @@
 
 `Python` `TypeScript` `LangGraph` `FastAPI` `React` `Vue` `Java`
 
+[邮箱](mailto:1119570058@qq.com) · [GitHub](https://github.com/Sprayming) · 杭州
+
 </div>
 
 ---
@@ -42,4 +44,6 @@
 
 ## Contact
 
+- 邮箱：[1119570058@qq.com](mailto:1119570058@qq.com)
 - GitHub：[@Sprayming](https://github.com/Sprayming)
+- 地点：杭州（可接受远程 / 出差）
