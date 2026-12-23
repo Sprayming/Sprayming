@@ -1,16 +1,30 @@
-# 周明 · AI 应用开发工程师
+<div align="center">
+
+# Hi, I'm 周明 👋
+
+### AI 应用开发工程师 · Agent 工作流 · NL2SQL · 私有化交付
 
 > 把 AI 应用做成能交付的工程：状态可控、结果可评测、数据不出域。
 
-## 方向
+`Python` `TypeScript` `LangGraph` `FastAPI` `React` `Vue` `Java`
+
+</div>
+
+---
+
+## About Me
+
+我做 AI 应用开发，关注的是把能力做成能上线、能交付、能被评测的产品，而不是跑通一次的 demo。
+
+我的工作集中在几个交点上：
 
 - **Agent 工作流**：LangGraph 状态机、中断恢复、幂等重放、HITL 人工审批闭环
-- **NL2SQL / 自助分析**：语义层受控计划 + 自由 SQL 双通道，AST 白名单与只读护栏
-- **数据中台**：四层数仓、指标注册表、质量门禁、指标查询 API
+- **NL2SQL 与自助分析**：语义层受控计划 + 自由 SQL 双通道，AST 白名单与只读护栏
+- **数据中台与指标治理**：四层数仓、指标注册表、质量门禁、指标查询 API
 - **评测体系**：一份产物契约收口多套异构 AI 评测，指标退化即拦截
 - **私有化交付**：本地模型接入、全链路审计留痕、可观测性
 
-## 项目
+## Projects
 
 | 项目 | 说明 | 技术栈 |
 | --- | --- | --- |
@@ -22,10 +36,10 @@
 | [ai-data-eval-hub](https://github.com/Sprayming/ai-data-eval-hub) | 跨项目评测门禁：一份产物契约收口多套异构评测，指标退化即拦截 | Python · DeepEval |
 | [rag-knowledge-base](https://github.com/Sprayming/rag-knowledge-base) | 企业知识库 RAG：混合召回 + 重排 + citations，含问答服务与评测 | Python · RAG · 向量检索 |
 
-## 技术栈
+## Tech Stack
 
-`Python` `FastAPI` `LangGraph` `Pydantic` `TypeScript` `React` `Vue` `ECharts` `AntD` `MySQL` `Redis` `Docker` `Java` `Spring AI`
+`Python` `FastAPI` `Pydantic` `LangGraph` `TypeScript` `React` `Vue` `ECharts` `AntD` `MySQL` `Redis` `Docker` `Java` `Spring AI`
 
-## 联系
+## Contact
 
 - GitHub：[@Sprayming](https://github.com/Sprayming)
